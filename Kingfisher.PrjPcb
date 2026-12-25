@@ -255,23 +255,6 @@ GenerateClassCluster=0
 DocumentUniqueId=ILOIUTVD
 
 [Document13]
-DocumentPath=Kingfisher_v1.PcbDoc
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=FCLBFHVF
-
-[Document14]
 DocumentPath=Kingfisher.SCHLIB
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -288,7 +271,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=XHKUQMSC
 
-[Document15]
+[Document14]
 DocumentPath=Kingfisher.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -305,7 +288,7 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=THNIRJVP
 
-[Document16]
+[Document15]
 DocumentPath=Kingfisher.BomDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
