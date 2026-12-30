@@ -1,0 +1,276 @@
+(footprint "D_BZT52-C12_R1_00001"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 4.632198 -0.288471 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "0c51ae3b-f287-4811-98f8-3d101bb7f67e")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "BZT52-C12_R1_00001"
+		(at -4.740402 11.214102 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "748ee6b6-18e4-4351-a537-338c540a2e4b")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "15a1800c-9c9e-42c5-8313-01baa2e20cb1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" "Zener Diode"
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "b2ce76d1-4129-4c60-8725-5e3e6f04d77f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify mirror)
+		)
+	)
+	(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/bzt52-c12-r1-00001/panjit-international.html?utm_currency=USD&region=asia"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "28063dd4-1dd3-4c55-8ed2-5f984df7f235")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "ARROW PART NUMBER" "BZT52-C12_R1_00001"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "092eb131-a85a-419b-9803-3ecb915aa4ff")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/Panjit/BZT52-C12_R1_00001?qs=sPbYRqrBIVnFDVWTixKe9Q%3D%3D"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "3c7f7420-e990-446b-9164-49b34212d938")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MOUSER PART NUMBER" "241-BZT52-C12R100001"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "1b387845-ff2f-415f-94a2-c2fe64cc801a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MANUFACTURER_PART_NUMBER" "BZT52-C12_R1_00001"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "f479361a-dc78-466f-8825-5bc164f2cb0c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "MANUFACTURER_NAME" "PANJIT"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "d7237ea8-7c92-4a56-b8e0-e331d3a084e1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "HEIGHT" "1.35mm"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "d582110a-fb92-4ad5-a83f-a95a8223f73c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "DATASHEET LINK" "https://www.panjit.com.tw/upload/datasheet/BZT52-C2V4_SERIES.pdf"
+		(at 0 0 0)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "fb648a5a-a33a-4f3d-91d3-1a2146086864")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(sheetname "Main\\Interface")
+	(sheetfile "Main\\Interface.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.325 0.8)
+		(end -1.325 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "ecd4e68d-1484-4749-be89-bd92c7a820e2")
+	)
+	(fp_line
+		(start 1.325 -0.8)
+		(end -1.325 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "b09d1e96-ee8b-4998-adef-b82b352578af")
+	)
+	(fp_line
+		(start 1.325 0.8)
+		(end -1.325 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "90098710-f5e8-43db-b8e7-26dc65dca88b")
+	)
+	(fp_line
+		(start 1.325 0.8)
+		(end 1.325 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "8d5e24ac-712f-45c8-ad0d-390b13e719af")
+	)
+	(fp_line
+		(start -3.125 1.8)
+		(end -3.125 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "eb2aab09-7a22-4cd7-a915-f719bf6dbfbe")
+	)
+	(fp_line
+		(start 3.125 -1.8)
+		(end -3.125 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "0b677fa9-f67d-4ce5-a5d9-59bed0371847")
+	)
+	(fp_line
+		(start 3.125 1.8)
+		(end -3.125 1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "75468d7e-9536-4e82-8f88-24f7bf196080")
+	)
+	(fp_line
+		(start 3.125 1.8)
+		(end 3.125 -1.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "af010609-3a70-428d-bb3d-65a1b474fcd4")
+	)
+	(pad "1" smd rect
+		(at -1.64 0 90)
+		(size 1.22 0.97)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "654b481c-438f-4358-b900-bbb106753dc0")
+	)
+	(pad "2" smd rect
+		(at 1.64 0 90)
+		(size 1.22 0.97)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "83d3faac-cebf-4964-b560-531fd3ad5699")
+	)
+	(embedded_fonts no)
+	(embedded_files
+		(file
+			(name "BZT52-C12_R1_00001.stp")
+			(type model)
+			(data |KLUv/WAPvV3hAPpNkS4v0IqoptgkDbYw4vU10h4GZCJ9cjrB+w6XtVTcnDg5U2R3b9a2TXTJ4GCU egz0GBXiA5oCcQJ4aIhYwkLCIuVhcfD38w36KPMuhxYgTzy73rW93tyc7WZL66Wh9axmWYel8IqX d5cZIUjZmVkZGVkNrTb2ulxZWFlYV68rK6uimmpNncaqTiZTk4p0ZGRURdSjUul1824R2xuqtVRq exihaTt9NXxqT3OmdjadWpMBUtN2StOZ/gsikP//yeH/f0hfh3hGn85ZOSw3ib+hUlrk7t+2b5/Z XHagItfnevzMTEzMS3ReWlYlGb3ZnDwajYmRYiLe8dCw0IHQoUXFG57v8YA8lgfJRIUDgiQUkgnK OuDhnZ1d5V2EhK6Rzr1zZksiknIC7SBHQak8mJWVxCSCIq2wmIhAGnwLDBAyigcVtRsbezkykKOK 1MEuwLJA1nJZgOLBAwJgQkE5pH4BMjlBoURYLAwgFjMIiQcUBRYVqUQgabU8SBZQQx3ab6KriIgF YqmgRDy0ZQERQVkwkZA4KGyYslDwICFZAELyhlxggCAAeTBAQWHwYAGxVCQRC8XDQaFCAxkaEB6Q B0YFBy4WYNEACBcTKkCAcGGBAUFCBMtxWCYEsFgoHlRIFgcJMYmgVCyVCpSQTCAkFBEIAksEAwmJ xSJxkSUCiUwiIiYOIpMKRwMAIBwNDA0qDCSWCHM0PBwORwI2JETggKguODYYgLGRofHwwLMElYmj oSFpgQFiqZBYMFCRmEgqFMuDxAOLCIkCSgSDBI6GephQVBYHlIWBg4GISkPUoTuLTjyHWh8WiglE NUAiU5GYUCSTiqVCIXkgKypEWThYHiQRExZUMSlANfzaqYQMCQ1sTLiA4A8IucELDJAH5MFAhAIH S0VFpgMKygL8AgQfDHcLkMcD8ngwVB4eQFAoJmy6ALEFhorEUrFQTCwUFsuEpEFFPShgOBy4gCAh 4yIBEDAecDgmaDTguNi4iODAmKABgaFSgKUiQXmghQQKNNACZGYI8shAgAQKGBEsMBYgYUPjAY2N ChcPhyMB5BFhwkWEjIsNCg4HLjI0JGxcZEzA2MiQ8JhITBYsEBYRlAdKhUIxYSF5mERMTEgcAnB0 IYECkooEIoECD0sFhMTS8HhAHVZyOMZRhwMcEgwmC0wqFAeUygPJg4FB4mBp8FDxyIhAI0MBGQ8g j0fQMUGDAgUMCBoTIHBMLJUKx1IheXBkYEBAeTBAGh4TNBKwUUHycCRggDxqASgKAE6FxqHjUDT0 gDwg2KAQoUgjhUPNawKVSQCiEogggggSmHCxgAQeDIsDiUTDowrQA9LwcAAjgoYDB4TkAQNjwoIH A4MEZVKZmFA8VCwQFkvEZEECBSgWCMnSIIECJYeamjpQKiYBaEREYyLi4aHh0bCQsFgcxDr8Bn8+ Ql9eHt7dXZ1dHV0hHl2vc3O33q1kNluamZmZmdnYy8rMysrKysrMysrKqoqqRdWaspo62cmURHRk ZGRkZWRkZERGZK2SDdmQ1c1msVfs1epaq7XalDq1j33MVY/VzMzMzGzGXlZVVR2re9l/ep3e51g/ 729XzzQRSvTcRtedy3yZ9toCxFwuk1/k+m7DOY/Hf01mObESAcgdgBqAMcAABFCJheKBIql4YCGB jgSYD2BsSHA0oOGAPDYyMB7AgHDhwMS1EIuDpTJJy1qokJBQVKYTkwYVEXkFIbFMZDVrcrIBETQU PBiO5SZWJhaesA6rWIZVWIRVrCJIExjW4K98lVd4d+LdnV3arqjnobmk3uh6czebLc2ahnZmZlZG RVa1OqtajdVYvVyZeIV1ZeWyqqqialWrpuo0dTK9qExJSUVHC4yqqByIiqhKNdShKqq33MoWtq5V 1ha1sEWtttqa1tTUVDqnstPCqbsX2ZRN1RQe0dQZFU11qlMzNVO/n8/j6Y6/2317vU7v5/Pbvu10 n0ajz2ZzmVwm1/RzPR7n1X0+nZiYl5aXlpWZlZSUvyZN0pGOZKREYyLiJOLhoSEVIiEVETERx+fL ++URHh7ZUR3RUalHc2RHc3SjG9kojdAIjc7IzMjMzIisZmRU5BdlkY2yCIscruiKrLDMV1VEbouc d9SiKZqiE+FPZKIkQiIkOiKjI6OiLCIiIirREL2vm3Wz2CEsXalKpRK1NKWSlab0oQ/NeMhDOYRD N3RDVlZDNIRDNNShGbo/9/N5fPG31+v09vR+bp/ft+0z+my+2+YymVyX647Hd6LD8uLtvlop4sxM TIdLzEtLW1ZmKZuTiTUiYiJiz+fz+fT8tul2Oo0+n81lc5lcR5PrjsfP+tlzOjMzMzMzMzMzJ4+Y iIiYTcQ8TMMsLCQsEhYHDQd/P19eHt4d3p3doc+ujo6uV9fLubk0W1oa2hnamZnNrMzSxshqY6+X K8tcWVlZWVlZWVlZWVlZU2nKSkpKSkrKSkpKSqMsIsoiylLWUZZyqL+bzWZzyNi8XtN647xZq0ql pLZUR9N8vdxsNi1d5+TkpBNv0mxycl6TNFk3k5V/yPzO5P3MIxb+vuDOXqfT+3k/v+u3bafR57O5 bC6T0eS6Hv9upjMTMz3GvLz83cwSK5ESmziJk3hE49GY2ExERDw0LCwkLBIWBw0Hfz9DX14e3h3e nd2hz66urkpGR9ezV1L25uZuaHizYRra2ZlZmVkZGRpZrTYfe7nQhVmIlYV19bqysqqiQips4RR2 Ck84VoUnNKHpkpIQCV1HaIRFRUSlEg6hEQ7hiy+62WKxeFasYharSEUqtsXi4D2Yg26LOYjoQsQ0 PEJE9BjiDP6/f3eHd2e/+tGPfv3N+/ldv207jUafzWdz2Z4uk8k/1/X46XRmYmZmZp7l5eXl5eXh 5NFIaUxMRDw8NCw0LCSsRCQsdnDwV/yVz5d4d3d2mHl3d9ebu9vZbGmYdmd3u7MzMys7MrLaWG3s NVf2clWVC6sqVVVUVC3MnGpNveqmMx0dHR0dHR0dHR0dHR2de3S9Xq/Xo+v1er1Sr9fr0fV6vc/N zdFRpHNzc725ubm5uXFe3dzcXKU3Nzdz/+/n/Tx+5vB3e51ur9P7fn6f33Ym9ow+m21zuUy2bTl+ Om+yMzPTLkzLS8vKzMzMzBMHD6Zt27ZttD3pdA6mMz/HZ847lekmWSXmYM7lpeVYVlZSDmUzszmZ k3890UihgkaFDAkbGQsYSEwqDRg8kFBAZAVlApJYejsVGQUMKCzu8AElwqxKslBILBYQIcSkjTSo UBREGBBRYnHw3wQNBxgiGKhMbREheZhISBo8LA7ybIoIQNCmRXd209dN66bOIrub9uamtxvkQSFD wsSDwTbNOZui2fScNTWbjk3LpmTT2nRsmqCBapVJQ9n0bp81rWk5sa7MqoZcRTWt6VTuTt1JU8Sc Hi2wjYqm06HS0Itet9PstNNOO+20aq0Sdjptp9Pp0znTmU47nd7dT7OZTmmmM53pTP87P9M8Hn+3 1//T+7l9ft92O51G/4w+m++2uVxG7JHJtVHRTD0eP29/Op+JeXlpWWlZSYlJ2WxOHo3GRMRExMPj oaFhISHiB4/H3/P4+/1ebt7v9+b9fr/f7/f7/X632zHtdrvdbj+zlz3tZSc72Wu3sdfr9Xrdbq/X 6+VmvV7P3+/1er1eWa/X6XQ6nU6n1+l0OplOp9Pp9A79fdHfu3efPRZ7vfV939P7vu/tct/38/l8 Pp/P5/P53Obz+Xw+n9+nuZ/P4+9/3V6n1/z03vdt3zbatm3btm3btl0j5vhpZ2JmYl4+Ly0tKykp m5PNyeO48mhERCMiGo1Go9FoLA6+8D77fHh3d3Z1dnV0eHS9udvmbra0NLQe2pmZWRlZGVkt76w2 9rtcLpfN5XK5XO5tdLlcLpvL5TKZTCaTyeQymUwuIpPJZDKZTCbXdV3j1Va7trrqqqmu63pcj8d1 PR7n2MXx+MY2rhrTuNTxjG08498/3s/j73d7/vkMiimo9GKN53GqkZGAgAACEjO5DEfRJMjCRGVn ZCXmJ+OBwyJRQEAalAJhwUgYEsdgIIdSHMogGEoECAIZgAcEvt+sh37O27uieDcUfg8oo8QmbT7Q b8wgEfpVtVR2is4gPqxUctjKeBKnHN2FZ0OEn0YZZetnnE9dNQ3DpOidOouWMPbWUDycgCIRkV7u g6ErSxqgwnNh0fGTrX6FdSpug0tCLdggtmZGxd/5mcmwn0uUj0hRrwp7JeQmhLAtJtXyuD3Qrpvs 6EXAQZy7dfhf0wl2y65/x2gF79qFTwJOcOqHn5P42TK11wZQpHsCMX9kInSZJHT2R6GydMVhpGXQ jk91GmMaAAM6FsKisL+XBedrV/wjapBTkNE1pDXF23rrC7xBi/v5+veM7A4LcfXz5UrxUKKb7lN9 cn626SxCfr4Ujvi5C8zCzzrofJ/vDwi5uP4j7PNFI+Nq2d+K+nyS7s/AXMGuoAy1hmZ15vP9MdG7 qgfjczcMrYEJnzUvPkdBFgXYe75OK+ueO+iKuWcdtOLt+ZpQpj13E8qyZ92kYc+X0vbcRkvyn9ab NBXlqjnOCKmt59vLR26CA3e5VqwBruLibziE3tgbpy8tRen9EgJmi9RPtAhH5rGhYS7GQCDnuLmM 528KYsLYvm5DlM1FpajY9DQ3Qv88SUX22WDY3Tq1+WR+pjpRpWImiQoDy28/KAZsdKywUi7+XgKH 5257Dj82+m0FSFvpAIJkL7TysV+HjiBrJmknKkKNR/fMutoO+xEMf0LjEzSZIgiKnfTp5bbQq7sP Q21X3TpJdIzznvDK5yWTMYv9dOtm3ry4zHxwF5QG1x0zlCOTCC4NdZclTpIDSSCKAnCd6eqhITy8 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|)
+			(checksum "BCE059430979DC3EBCE33A8A37BB751C")
+		)
+	)
+	(model "kicad-embed://BZT52-C12_R1_00001.stp"
+		(offset
+			(xyz -0 -0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 0)
+		)
+	)
+)

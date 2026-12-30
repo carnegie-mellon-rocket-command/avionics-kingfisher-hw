@@ -1,0 +1,387 @@
+(footprint "R_0603WAF5101T5E"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.179614 -2.193798 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "758202bc-ff0a-4d5d-aa50-1d2543d690b6")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "0603WAF5101T5E"
+		(at 8.670473 2.302002 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "6f0f5dd7-d57f-4a7a-9cf0-19a9160b35b6")
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7df39042-757f-4dd8-a1a2-d532e59582ed")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Resistor, 5.1kΩ, ±1%, 100mW, 75V, ±100ppm/℃, -55℃~+155℃, SMD 0603"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06b21755-3186-4b4f-bc71-19d85d71ff45")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "COMPONENTLINK2URL" "https://jlcpcb.com/partdetail/C23186"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97086d73-7bc1-4ea9-9533-b6e88a58181f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "COMPONENTLINK2DESCRIPTION" "JLCPCB Part URL"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34e07527-ee9a-4d4d-897d-47c656d24334")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "COMPONENTLINK1URL" "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2206010116_UNI-ROYAL-Uniroyal-Elec-0603WAF5101T5E_C23186.pdf"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "75e6c396-75dd-4618-a2fe-89db3f078fce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "COMPONENTLINK1DESCRIPTION" "Datasheet"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f96f6050-775c-4e48-9cf2-4ee84abd7d4c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TEMPERATURE RATING" "-55℃~+155℃"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a25d0ef-ee12-4a73-913f-a599404d3138")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TEMPERATURE COEFFICIENT" "±100ppm/℃"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ed65cd68-1c76-4790-bec8-7e0829d7a907")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "VOLTAGE RATING" "75V"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5f19e098-b77d-4d64-8098-665fce4337de")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "TOLERANCE" "±1%"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2d1b53ba-6af9-4bf0-b985-4b460380ecd7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB BASIC PART" "Yes"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d63433c5-1f1a-4dfe-8f7d-f49b1a9562b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "PACKAGE SIZE" "0603"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e256e9a4-672b-4d6f-84b7-0a3699d549fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "RESISTANCE" "5.1kΩ"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4cfb720a-e521-4860-b7a8-ff56688cbcf3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "CATEGORY" "Resistors"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1ba55be-929e-4ce5-9ae9-e96635ad3814")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "POWER RATING" "100mW"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13cab8b4-6bb4-4aa3-ad33-cb614bc333e7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLCPCB PART NUMBER" "C23186"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "207577fc-2ba3-4e64-b3ee-b16907633f28")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER PART NUMBER 1" "C23186"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6cc38e35-8327-4d6e-bc9c-dffdc5cdb6c4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER PART NUMBER" "0603WAF5101T5E"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "186cf5b6-b519-43a9-8361-433798b6ac66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" "Uniroyal"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "68cb703e-ca1f-4f58-9ae2-9622332ca300")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SUPPLIER 1" "LCSC"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f99aa4ba-375f-459e-b351-5bf8e6a46b71")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(sheetname "Main\\USB-C")
+	(sheetfile "Main\\USB-C.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.85 0.45)
+		(end -0.85 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "df5373d5-a882-4164-ab02-3798e6f836d6")
+	)
+	(fp_line
+		(start 0.85 -0.45)
+		(end -0.85 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "2f6b45e2-925a-4a8d-b87f-061b07c20cdd")
+	)
+	(fp_line
+		(start 0.85 0.45)
+		(end -0.85 0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "cd38cb89-488e-4b06-8dd0-1dce383cbae3")
+	)
+	(fp_line
+		(start 0.85 0.45)
+		(end 0.85 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.13")
+		(uuid "154c852c-a74b-409b-a908-855a5596db02")
+	)
+	(fp_line
+		(start -1.397 0.7)
+		(end -1.397 -0.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "a897fb6a-c504-4bd3-be8a-985d4a39a509")
+	)
+	(fp_line
+		(start 0 0.45)
+		(end 0 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "fd43fc21-6681-4ff4-9b38-a99c98d05ff8")
+	)
+	(fp_line
+		(start 0.45 0)
+		(end -0.45 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "556e0f46-8802-45ce-94a9-a673e50693e9")
+	)
+	(fp_line
+		(start 1.397 -0.7)
+		(end -1.397 -0.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "35e537d3-97dd-4a86-97b9-940a81da2236")
+	)
+	(fp_line
+		(start 1.397 0.7)
+		(end -1.397 0.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "90da73cf-2151-45e6-962f-c7dc2a4484b2")
+	)
+	(fp_line
+		(start 1.397 0.7)
+		(end 1.397 -0.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "User.15")
+		(uuid "9df5abba-fb05-42d6-b21b-4cc25787c80a")
+	)
+	(pad "1" smd rect
+		(at -0.827 0 90)
+		(size 0.9 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "7f446266-4de0-4317-9cfa-d4310be9afc0")
+	)
+	(pad "2" smd rect
+		(at 0.827 0 90)
+		(size 0.9 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d22dc52e-dcc2-40da-9efc-4ccedb45ec5f")
+	)
+	(embedded_fonts no)
+)
