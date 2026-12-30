@@ -25,6 +25,9 @@ URL = "https://easyeda.com/api/products/{}/components?version=6.4.19.5"
 ALIASES = {"G": "1", "S": "2", "D": "3"}
 # JLC footprints that number pads differently from ours: LCSC -> {JLC pad: our pad}.
 PIN_MAPS = {"C88373": {"2": "1", "1": "3", "3": "2"}}  # U.FL: JLC calls the signal pad 2
+# Two-pin parts whose pad 1 is the anode on this board (others follow KiCad: 1 = cathode).
+ANODE_ON_PAD1 = {"LED1"}
+SWAP = {"1": "2", "2": "1"}
 FIT_MM = 0.6      # worst mean pad error still counted as a match
 MARGIN_MM = 0.15  # the runner-up angle must be this much worse
 
@@ -144,6 +147,8 @@ def main():
             continue
         mine = [(ALIASES.get(p.GetNumber(), p.GetNumber()), p.GetPosition().x / 1e6, -p.GetPosition().y / 1e6)
                 for p in fp.Pads() if p.GetNumber()]
+        if ref_des in ANODE_ON_PAD1:
+            mine = [(SWAP[n], x, y) for n, x, y in mine]
         bottom = fp.IsFlipped()
         angle, errors, by_name = fit(pads, mine, bottom)
         if angle is None:

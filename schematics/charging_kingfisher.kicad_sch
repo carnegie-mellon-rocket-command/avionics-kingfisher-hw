@@ -1805,301 +1805,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*LBQ99G01P1R1351*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_LBQ99G01P1R1351_1_0"
-				(polyline
-					(pts
-						(xy 2.54 0)
-						(xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 5.08)
-						(xy 5.334 4.318)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.572 3.556)
-						(xy 3.81 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54)
-						(xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0)
-						(xy 10.16 2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.334 4.318)
-						(xy 4.572 3.556)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 5.08)
-						(xy 7.874 4.318)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 2.54)
-						(xy 3.81 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.112 3.556)
-						(xy 6.35 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.874 4.318)
-						(xy 7.112 3.556)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 2.54)
-						(xy 6.35 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 2.54)
-						(xy 10.16 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0)
-						(xy 12.7 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54)
-						(xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "C_CL10A106KP8NNNC:C_CL10A106KP8NNNC"
 			(pin_numbers
 				(hide yes)
@@ -3876,6 +3581,853 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED_KT-0603B:LED_KT-0603B"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "KT-0603B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_KT-0603B:LED_KT-0603B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Blue LED 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*LBQ99G01P1R1351*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "KT-0603B"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_KT-0603B_1_0"
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08)
+						(xy 5.334 4.318)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.572 3.556)
+						(xy 3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54)
+						(xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 10.16 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.334 4.318)
+						(xy 4.572 3.556)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 5.08)
+						(xy 7.874 4.318)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 2.54)
+						(xy 3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 3.556)
+						(xy 6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.874 4.318)
+						(xy 7.112 3.556)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 2.54)
+						(xy 6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 2.54)
+						(xy 10.16 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0)
+						(xy 12.7 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED_KT-0603G:LED_KT-0603G"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "KT-0603G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_KT-0603G:LED_KT-0603G"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Green LED 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*LBQ99G01P1R1351*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "KT-0603G"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_KT-0603G_1_0"
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08)
+						(xy 5.334 4.318)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.572 3.556)
+						(xy 3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54)
+						(xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 10.16 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.334 4.318)
+						(xy 4.572 3.556)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 5.08)
+						(xy 7.874 4.318)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 2.54)
+						(xy 3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 3.556)
+						(xy 6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.874 4.318)
+						(xy 7.112 3.556)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 2.54)
+						(xy 6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 2.54)
+						(xy 10.16 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0)
+						(xy 12.7 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "R_0603WAF4700T5E:R_0603WAF4700T5E"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "470Ω"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "R_0603WAF4700T5E:R_0603WAF4700T5E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "470 ohm 1% 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*FP-RT0603-MFG*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "0603WAF4700T5E"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0603WAF4700T5E_1_0"
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 4.318 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 5.842 1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.842 1.27)
+						(xy 7.112 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 -1.27)
+						(xy 8.382 1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.382 1.27)
+						(xy 9.652 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 9.652 -1.27)
+						(xy 10.922 1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.922 1.27)
+						(xy 12.192 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.192 -1.27)
+						(xy 12.7 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 0)
+						(xy 13.462 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 17.78 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -8510,7 +9062,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351")
+		(lib_id "LED_KT-0603B:LED_KT-0603B")
 		(at 86.36 132.08 180)
 		(unit 1)
 		(body_style 1)
@@ -8531,7 +9083,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603B"
 			(at 73.406 139.954 0)
 			(hide yes)
 			(show_name no)
@@ -8543,7 +9095,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+		(property "Footprint" "LED_KT-0603B:LED_KT-0603B"
 			(at 86.36 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8565,7 +9117,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Blue LED 0603"
 			(at 86.36 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -8576,7 +9128,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 70.612 129.286 0)
 			(hide yes)
 			(show_name no)
@@ -8588,7 +9140,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 70.612 129.286 0)
 			(hide yes)
 			(show_name no)
@@ -8600,7 +9152,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 70.612 129.286 0)
 			(hide yes)
 			(show_name no)
@@ -8612,7 +9164,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603B"
 			(at 70.612 129.286 0)
 			(hide yes)
 			(show_name no)
@@ -8624,7 +9176,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 70.612 129.286 0)
 			(hide yes)
 			(show_name no)
@@ -8636,7 +9188,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 70.612 129.286 0)
 			(hide yes)
 			(show_name no)
@@ -8672,7 +9224,16 @@
 				(justify right bottom)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C2288"
+			(at 86.36 132.08 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603B"
 			(at 86.36 132.08 0)
 			(hide yes)
 			(effects
@@ -9591,7 +10152,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351")
+		(lib_id "LED_KT-0603G:LED_KT-0603G")
 		(at 86.36 124.46 180)
 		(unit 1)
 		(body_style 1)
@@ -9612,7 +10173,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603G"
 			(at 73.406 132.334 0)
 			(hide yes)
 			(show_name no)
@@ -9624,7 +10185,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+		(property "Footprint" "LED_KT-0603G:LED_KT-0603G"
 			(at 86.36 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9646,7 +10207,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Green LED 0603"
 			(at 86.36 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -9657,7 +10218,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 70.612 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9669,7 +10230,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 70.612 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9681,7 +10242,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 70.612 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9693,7 +10254,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603G"
 			(at 70.612 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9705,7 +10266,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 70.612 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9717,7 +10278,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 70.612 121.666 0)
 			(hide yes)
 			(show_name no)
@@ -9753,7 +10314,16 @@
 				(justify right bottom)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C12624"
+			(at 86.36 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603G"
 			(at 86.36 124.46 0)
 			(hide yes)
 			(effects
@@ -11683,7 +12253,7 @@
 		)
 	)
 	(symbol
-		(lib_id "R_RT0603BRB07150RL:R_RT0603BRB07150RL")
+		(lib_id "R_0603WAF4700T5E:R_0603WAF4700T5E")
 		(at 53.34 124.46 0)
 		(unit 1)
 		(body_style 1)
@@ -11704,7 +12274,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "RT0603BRB07150RL"
+		(property "Value" "470Ω"
 			(at 57.404 128.524 0)
 			(hide yes)
 			(show_name no)
@@ -11716,7 +12286,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "R_RT0603BRB07150RL:R_RT0603BRB07150RL"
+		(property "Footprint" "R_0603WAF4700T5E:R_0603WAF4700T5E"
 			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11738,7 +12308,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thin Film 0603 150 Ohm 0.1% 1/10W ±10ppm/°C Molded SMD"
+		(property "Description" "470 ohm 1% 0603"
 			(at 53.34 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -11749,7 +12319,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "0.55mm"
+		(property "HEIGHT" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11761,7 +12331,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "SERIES" "RT"
+		(property "SERIES" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11773,7 +12343,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DIGIKEY DESCRIPTION" "Res Thin Film 0603 150 Ohm 0.1% 1/10W ±10ppm/°C Molded SMD"
+		(property "DIGIKEY DESCRIPTION" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11785,7 +12355,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DEVICE CLASS L3" "Chip SMD Resistors"
+		(property "DEVICE CLASS L3" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11797,7 +12367,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "PACKAGE" "RT0603"
+		(property "PACKAGE" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11809,7 +12379,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "COMPONENTLINK2URL" "http://www.yageo.com/documents/recent/PYu-RT_1-to-0.01_RoHS_L_9.pdf"
+		(property "COMPONENTLINK2URL" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11821,7 +12391,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "OCTOPART" "https://octopart.com/rt0603brb07150rl-yageo-71393387"
+		(property "OCTOPART" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11833,7 +12403,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "LEAD FREE" "Yes"
+		(property "LEAD FREE" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11845,7 +12415,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "TEMPERATURE RANGE LOW" "-55°C"
+		(property "TEMPERATURE RANGE LOW" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11857,7 +12427,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DEVICE CLASS L1" "Passive Components"
+		(property "DEVICE CLASS L1" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11869,7 +12439,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "POWER RATING" "0.1W"
+		(property "POWER RATING" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11881,7 +12451,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER" "Yageo"
+		(property "MANUFACTURER" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11893,7 +12463,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "FOOTPRINT URL" "http://www.yageo.com/exep/pages/download/literatures/PYu-R_Mount_10.pdf"
+		(property "FOOTPRINT URL" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11905,7 +12475,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ROHS" "TRUE"
+		(property "ROHS" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11917,7 +12487,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "RT0603BRB07150RL"
+		(property "MANUFACTURER PART NUMBER" "0603WAF4700T5E"
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11929,7 +12499,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "TOLERANCE" "0.001"
+		(property "TOLERANCE" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11941,7 +12511,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
+		(property "COMPONENTLINK2DESCRIPTION" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11953,7 +12523,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "AUTOMOTIVE" "No"
+		(property "AUTOMOTIVE" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11965,7 +12535,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "IPC LAND PATTERN NAME" "RESC16080X45"
+		(property "IPC LAND PATTERN NAME" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11977,7 +12547,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "DEVICE CLASS L2" "Resistors"
+		(property "DEVICE CLASS L2" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -11989,7 +12559,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "VOLTAGE RATING" "75V"
+		(property "VOLTAGE RATING" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12001,7 +12571,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ALTIUM_VALUE" "150Ω"
+		(property "ALTIUM_VALUE" ""
 			(at 63.5 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12012,7 +12582,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "TEMPERATURE" "-55°C to +155°C"
+		(property "TEMPERATURE" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12024,7 +12594,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "CATEGORY" "Res"
+		(property "CATEGORY" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12036,7 +12606,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "TEMPERATURE COEFFICIENT" "10 ppm/°C"
+		(property "TEMPERATURE COEFFICIENT" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12048,7 +12618,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "RESISTANCE" "150Ω"
+		(property "RESISTANCE" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12060,7 +12630,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "TEMPERATURE RANGE HIGH" "+155°C"
+		(property "TEMPERATURE RANGE HIGH" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12072,7 +12642,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "COMPOSITION" "Thin Film"
+		(property "COMPOSITION" ""
 			(at 52.832 122.936 0)
 			(hide yes)
 			(show_name no)
@@ -12084,7 +12654,16 @@
 				(justify left bottom)
 			)
 		)
-		(property "LCSC" "C860127"
+		(property "LCSC" "C23179"
+			(at 53.34 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
 			(at 53.34 124.46 0)
 			(hide yes)
 			(effects

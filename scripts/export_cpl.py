@@ -9,7 +9,7 @@ import csv, json, math, subprocess, sys, time
 from pathlib import Path
 import pcbnew
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check_cpl import ROOT, ALIASES, URL, center, fit, polarity_numbers, reference_pads
+from check_cpl import ANODE_ON_PAD1, SWAP, ROOT, ALIASES, URL, center, fit, polarity_numbers, reference_pads
 
 cache = Path.home() / ".cache/check_cpl"
 cache.mkdir(parents=True, exist_ok=True)
@@ -33,6 +33,8 @@ for fp in board.GetFootprints():
     bottom = fp.IsFlipped()
     mine = [(ALIASES.get(p.GetNumber(), p.GetNumber()), p.GetPosition().x / 1e6, -p.GetPosition().y / 1e6)
             for p in fp.Pads() if p.GetNumber()]
+    if ref in ANODE_ON_PAD1:
+        mine = [(SWAP[n], x, y) for n, x, y in mine]
     xs, ys = [p[1] for p in mine], [p[2] for p in mine]
     x, y = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
     kicad = fp.GetOrientationDegrees() % 360

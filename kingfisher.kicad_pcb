@@ -6802,7 +6802,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+	(footprint "LED_KT-0603B:LED_KT-0603B"
 		(layer "F.Cu")
 		(uuid "5adbf09a-c159-47a7-aa1c-0493257a173b")
 		(at 150.5331 85.9536)
@@ -6819,7 +6819,7 @@
 				)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603B"
 			(at 18.235387 3.775202 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -6843,7 +6843,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Blue LED 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6878,7 +6878,7 @@
 				)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6890,7 +6890,7 @@
 				)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6902,7 +6902,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603B"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6914,7 +6914,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6926,7 +6926,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6938,7 +6938,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6950,11 +6950,23 @@
 				)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C2288"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d701be68-60a3-4ee5-a512-ee3688525c9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "KT-0603B"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb5bbea9-9524-4263-b65a-c586f2b0f79e")
 			(effects
 				(font
 					(size 1 1)
@@ -12727,7 +12739,7 @@
 			)
 		)
 	)
-	(footprint "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+	(footprint "LED_KT-0603B:LED_KT-0603B"
 		(layer "F.Cu")
 		(uuid "8f965357-72cd-4611-9a47-3a1ef2cf05a0")
 		(at 140.6271 85.9536)
@@ -12744,7 +12756,7 @@
 				)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603B"
 			(at 18.235387 3.775202 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -12768,7 +12780,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Blue LED 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12803,7 +12815,7 @@
 				)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12815,7 +12827,7 @@
 				)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12827,7 +12839,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603B"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12839,7 +12851,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12851,7 +12863,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12863,7 +12875,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12875,11 +12887,23 @@
 				)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C2288"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2987b4e5-273e-4642-9525-67dd18bda909")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "KT-0603B"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47ccc713-743b-4ac1-b532-7e58cee47ae5")
 			(effects
 				(font
 					(size 1 1)
@@ -13917,7 +13941,7 @@
 			)
 		)
 	)
-	(footprint "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+	(footprint "LED_KT-0603B:LED_KT-0603B"
 		(layer "F.Cu")
 		(uuid "a4d6f199-dea3-48aa-b172-e62f720374e4")
 		(at 143.8021 85.9536)
@@ -13934,7 +13958,7 @@
 				)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603B"
 			(at 18.235387 3.775202 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -13958,7 +13982,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Blue LED 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13993,7 +14017,7 @@
 				)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14005,7 +14029,7 @@
 				)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14017,7 +14041,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603B"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14029,7 +14053,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14041,7 +14065,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14053,7 +14077,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14065,11 +14089,23 @@
 				)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C2288"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0765ae9-0da3-4f68-98fa-a0b64bbf64ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "KT-0603B"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "680df08f-0f4c-4735-b15e-66341d660d8d")
 			(effects
 				(font
 					(size 1 1)
@@ -18074,7 +18110,7 @@
 			)
 		)
 	)
-	(footprint "R_RT0603BRB07150RL:R_RT0603BRB07150RL"
+	(footprint "R_0603WAF4700T5E:R_0603WAF4700T5E"
 		(layer "F.Cu")
 		(uuid "d1c37145-1cc1-434a-92c0-558e0e3883cd")
 		(at 147.2311 89.1286 90)
@@ -18091,7 +18127,7 @@
 				)
 			)
 		)
-		(property "Value" "RT0603BRB07150RL"
+		(property "Value" "470Ω"
 			(at 10.129159 2.479802 90)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -18115,7 +18151,7 @@
 				)
 			)
 		)
-		(property "Description" "Res Thin Film 0603 150 Ohm 0.1% 1/10W ±10ppm/°C Molded SMD"
+		(property "Description" "470 ohm 1% 0603"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -18126,7 +18162,7 @@
 				)
 			)
 		)
-		(property "COMPOSITION" "Thin Film"
+		(property "COMPOSITION" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18138,7 +18174,7 @@
 				)
 			)
 		)
-		(property "TEMPERATURE RANGE HIGH" "+155°C"
+		(property "TEMPERATURE RANGE HIGH" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18150,7 +18186,7 @@
 				)
 			)
 		)
-		(property "RESISTANCE" "150Ω"
+		(property "RESISTANCE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18162,7 +18198,7 @@
 				)
 			)
 		)
-		(property "TEMPERATURE COEFFICIENT" "10 ppm/°C"
+		(property "TEMPERATURE COEFFICIENT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18174,7 +18210,7 @@
 				)
 			)
 		)
-		(property "CATEGORY" "Res"
+		(property "CATEGORY" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18186,7 +18222,7 @@
 				)
 			)
 		)
-		(property "TEMPERATURE" "-55°C to +155°C"
+		(property "TEMPERATURE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18198,7 +18234,7 @@
 				)
 			)
 		)
-		(property "ALTIUM_VALUE" "150Ω"
+		(property "ALTIUM_VALUE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18210,7 +18246,7 @@
 				)
 			)
 		)
-		(property "VOLTAGE RATING" "75V"
+		(property "VOLTAGE RATING" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18222,7 +18258,7 @@
 				)
 			)
 		)
-		(property "DEVICE CLASS L2" "Resistors"
+		(property "DEVICE CLASS L2" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18234,7 +18270,7 @@
 				)
 			)
 		)
-		(property "IPC LAND PATTERN NAME" "RESC16080X45"
+		(property "IPC LAND PATTERN NAME" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18246,7 +18282,7 @@
 				)
 			)
 		)
-		(property "AUTOMOTIVE" "No"
+		(property "AUTOMOTIVE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18258,7 +18294,7 @@
 				)
 			)
 		)
-		(property "COMPONENTLINK2DESCRIPTION" "Datasheet"
+		(property "COMPONENTLINK2DESCRIPTION" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18270,7 +18306,7 @@
 				)
 			)
 		)
-		(property "TOLERANCE" "0.001"
+		(property "TOLERANCE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18282,7 +18318,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER PART NUMBER" "RT0603BRB07150RL"
+		(property "MANUFACTURER PART NUMBER" "0603WAF4700T5E"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18294,7 +18330,7 @@
 				)
 			)
 		)
-		(property "ROHS" "TRUE"
+		(property "ROHS" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18306,7 +18342,7 @@
 				)
 			)
 		)
-		(property "FOOTPRINT URL" "http://www.yageo.com/exep/pages/download/literatures/PYu-R_Mount_10.pdf"
+		(property "FOOTPRINT URL" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18318,7 +18354,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER" "Yageo"
+		(property "MANUFACTURER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18330,7 +18366,7 @@
 				)
 			)
 		)
-		(property "POWER RATING" "0.1W"
+		(property "POWER RATING" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18342,7 +18378,7 @@
 				)
 			)
 		)
-		(property "DEVICE CLASS L1" "Passive Components"
+		(property "DEVICE CLASS L1" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18354,7 +18390,7 @@
 				)
 			)
 		)
-		(property "TEMPERATURE RANGE LOW" "-55°C"
+		(property "TEMPERATURE RANGE LOW" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18366,7 +18402,7 @@
 				)
 			)
 		)
-		(property "LEAD FREE" "Yes"
+		(property "LEAD FREE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18378,7 +18414,7 @@
 				)
 			)
 		)
-		(property "OCTOPART" "https://octopart.com/rt0603brb07150rl-yageo-71393387"
+		(property "OCTOPART" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18390,7 +18426,7 @@
 				)
 			)
 		)
-		(property "COMPONENTLINK2URL" "http://www.yageo.com/documents/recent/PYu-RT_1-to-0.01_RoHS_L_9.pdf"
+		(property "COMPONENTLINK2URL" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18402,7 +18438,7 @@
 				)
 			)
 		)
-		(property "PACKAGE" "RT0603"
+		(property "PACKAGE" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18414,7 +18450,7 @@
 				)
 			)
 		)
-		(property "DEVICE CLASS L3" "Chip SMD Resistors"
+		(property "DEVICE CLASS L3" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18426,7 +18462,7 @@
 				)
 			)
 		)
-		(property "DIGIKEY DESCRIPTION" "Res Thin Film 0603 150 Ohm 0.1% 1/10W ±10ppm/°C Molded SMD"
+		(property "DIGIKEY DESCRIPTION" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18438,7 +18474,7 @@
 				)
 			)
 		)
-		(property "SERIES" "RT"
+		(property "SERIES" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18450,7 +18486,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "0.55mm"
+		(property "HEIGHT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -18462,11 +18498,23 @@
 				)
 			)
 		)
-		(property "LCSC" "C860127"
+		(property "LCSC" "C23179"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d99137c3-41c9-43a1-86ff-1c40c24ef401")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "567e0ac5-ed45-4bf1-a200-43b663bd19f9")
 			(effects
 				(font
 					(size 1 1)
@@ -19223,7 +19271,7 @@
 			)
 		)
 	)
-	(footprint "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+	(footprint "LED_KT-0603G:LED_KT-0603G"
 		(layer "F.Cu")
 		(uuid "d70d0f25-a16c-4637-b3de-4d85265794b7")
 		(at 147.2311 85.9536)
@@ -19240,7 +19288,7 @@
 				)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603G"
 			(at 18.235387 3.775202 0)
 			(unlocked yes)
 			(layer "F.SilkS")
@@ -19264,7 +19312,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Green LED 0603"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19299,7 +19347,7 @@
 				)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19311,7 +19359,7 @@
 				)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19323,7 +19371,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603G"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19335,7 +19383,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19347,7 +19395,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19359,7 +19407,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -19371,11 +19419,23 @@
 				)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C12624"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b9f56cd0-da1a-4997-8615-e83b673c8ec8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "KT-0603G"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7a1ec00-de94-45eb-967a-e159ac0e2ecf")
 			(effects
 				(font
 					(size 1 1)
@@ -43732,7 +43792,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "D_BZT52-C12_R1_00001:D_BZT52-C12_R1_00001"
+	(footprint "D_BZT52C12:D_BZT52C12"
 		(layer "B.Cu")
 		(uuid "c85463a1-1d0f-4410-a265-a36541e66457")
 		(at 148.7551 124.8156 180)
@@ -43750,7 +43810,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "BZT52-C12_R1_00001"
+		(property "Value" "BZT52C12"
 			(at -4.740402 -11.214102 90)
 			(unlocked yes)
 			(layer "B.SilkS")
@@ -43775,7 +43835,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener Diode"
+		(property "Description" "12V Zener SOD-123"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -43786,7 +43846,7 @@
 				)
 			)
 		)
-		(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/bzt52-c12-r1-00001/panjit-international.html?utm_currency=USD&region=asia"
+		(property "ARROW PRICE/STOCK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43798,7 +43858,7 @@
 				)
 			)
 		)
-		(property "ARROW PART NUMBER" "BZT52-C12_R1_00001"
+		(property "ARROW PART NUMBER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43810,7 +43870,7 @@
 				)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/Panjit/BZT52-C12_R1_00001?qs=sPbYRqrBIVnFDVWTixKe9Q%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43822,7 +43882,7 @@
 				)
 			)
 		)
-		(property "MOUSER PART NUMBER" "241-BZT52-C12R100001"
+		(property "MOUSER PART NUMBER" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43834,7 +43894,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BZT52-C12_R1_00001"
+		(property "MANUFACTURER_PART_NUMBER" "BZT52C12"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43846,7 +43906,7 @@
 				)
 			)
 		)
-		(property "MANUFACTURER_NAME" "PANJIT"
+		(property "MANUFACTURER_NAME" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43858,7 +43918,7 @@
 				)
 			)
 		)
-		(property "HEIGHT" "1.35mm"
+		(property "HEIGHT" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43870,7 +43930,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://www.panjit.com.tw/upload/datasheet/BZT52-C2V4_SERIES.pdf"
+		(property "DATASHEET LINK" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -43882,11 +43942,23 @@
 				)
 			)
 		)
-		(property "LCSC" "C391448"
+		(property "LCSC" "C173429"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "997f1e99-f3e0-4573-a8fd-27e4fe0123ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "BZT52C12"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1eb8d91e-930b-45d9-a594-bf106fd88a1f")
 			(effects
 				(font
 					(size 1 1)

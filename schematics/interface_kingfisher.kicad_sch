@@ -1278,223 +1278,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "D_BZT52-C12_R1_00001:D_BZT52-C12_R1_00001"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "D_BZT52-C12_R1_00001:D_BZT52-C12_R1_00001"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Zener Diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*BZT52C12_R1_00001*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_BZT52-C12_R1_00001_1_0"
-				(polyline
-					(pts
-						(xy 2.54 0)
-						(xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.064 -2.54)
-						(xy 5.08 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.032)
-						(xy 5.08 -2.032)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.032)
-						(xy 6.096 2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0)
-						(xy 10.16 2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 2.54)
-						(xy 10.16 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54)
-						(xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 12.7 0)
-						(xy 10.16 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "R_0603WAF3300T5E:R_0603WAF3300T5E"
 			(pin_numbers
 				(hide yes)
@@ -1818,301 +1601,6 @@
 					(at -5.08 -5.08 0)
 					(length 5.08)
 					(name "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "*LBQ99G01P1R1351*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "LED_LBQ99G01P1R1351_1_0"
-				(polyline
-					(pts
-						(xy 2.54 0)
-						(xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.81 5.08)
-						(xy 5.334 4.318)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 4.572 3.556)
-						(xy 3.81 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54)
-						(xy 5.08 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 0)
-						(xy 10.16 2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.334 4.318)
-						(xy 4.572 3.556)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 5.08)
-						(xy 7.874 4.318)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 6.35 2.54)
-						(xy 3.81 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.112 3.556)
-						(xy 6.35 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.874 4.318)
-						(xy 7.112 3.556)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 8.89 2.54)
-						(xy 6.35 5.08)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 2.54)
-						(xy 10.16 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 0)
-						(xy 12.7 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 10.16 -2.54)
-						(xy 5.08 0)
-					)
-					(stroke
-						(width 0)
-						(type solid)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 15.24 0 180)
-					(length 2.54)
-					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -3349,6 +2837,536 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED_KT-0603B:LED_KT-0603B"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "KT-0603B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LED_KT-0603B:LED_KT-0603B"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Blue LED 0603"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*LBQ99G01P1R1351*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "KT-0603B"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LED_KT-0603B_1_0"
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 5.08)
+						(xy 5.334 4.318)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.572 3.556)
+						(xy 3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54)
+						(xy 5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 10.16 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.334 4.318)
+						(xy 4.572 3.556)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 5.08)
+						(xy 7.874 4.318)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 2.54)
+						(xy 3.81 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.112 3.556)
+						(xy 6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 7.874 4.318)
+						(xy 7.112 3.556)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 2.54)
+						(xy 6.35 5.08)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 2.54)
+						(xy 10.16 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 0)
+						(xy 12.7 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "D_BZT52C12:D_BZT52C12"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BZT52C12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "D_BZT52C12:D_BZT52C12"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "12V Zener SOD-123"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*BZT52C12_R1_00001*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "BZT52C12"
+				(at 0 0 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_BZT52C12_1_0"
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.064 -2.54)
+						(xy 5.08 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.032)
+						(xy 5.08 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.032)
+						(xy 6.096 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0)
+						(xy 10.16 2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 2.54)
+						(xy 10.16 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 10.16 -2.54)
+						(xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 0)
+						(xy 10.16 0)
+					)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 15.24 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -6850,7 +6868,7 @@
 		)
 	)
 	(symbol
-		(lib_id "D_BZT52-C12_R1_00001:D_BZT52-C12_R1_00001")
+		(lib_id "D_BZT52C12:D_BZT52C12")
 		(at 180.34 48.26 270)
 		(unit 1)
 		(body_style 1)
@@ -6871,7 +6889,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Value" "BZT52-C12_R1_00001"
+		(property "Value" "BZT52C12"
 			(at 183.134 55.626 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6882,7 +6900,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "D_BZT52-C12_R1_00001:D_BZT52-C12_R1_00001"
+		(property "Footprint" "D_BZT52C12:D_BZT52C12"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6904,7 +6922,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener Diode"
+		(property "Description" "12V Zener SOD-123"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -6915,7 +6933,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://www.panjit.com.tw/upload/datasheet/BZT52-C2V4_SERIES.pdf"
+		(property "DATASHEET LINK" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6927,7 +6945,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "HEIGHT" "1.35mm"
+		(property "HEIGHT" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6939,7 +6957,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER_NAME" "PANJIT"
+		(property "MANUFACTURER_NAME" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6951,7 +6969,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "BZT52-C12_R1_00001"
+		(property "MANUFACTURER_PART_NUMBER" "BZT52C12"
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6963,7 +6981,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MOUSER PART NUMBER" "241-BZT52-C12R100001"
+		(property "MOUSER PART NUMBER" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6975,7 +6993,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/Panjit/BZT52-C12_R1_00001?qs=sPbYRqrBIVnFDVWTixKe9Q%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6987,7 +7005,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ARROW PART NUMBER" "BZT52-C12_R1_00001"
+		(property "ARROW PART NUMBER" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -6999,7 +7017,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "ARROW PRICE/STOCK" "https://www.arrow.com/en/products/bzt52-c12-r1-00001/panjit-international.html?utm_currency=USD&region=asia"
+		(property "ARROW PRICE/STOCK" ""
 			(at 177.546 47.752 90)
 			(hide yes)
 			(show_name no)
@@ -7011,7 +7029,16 @@
 				(justify left bottom)
 			)
 		)
-		(property "LCSC" "C391448"
+		(property "LCSC" "C173429"
+			(at 180.34 48.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "BZT52C12"
 			(at 180.34 48.26 0)
 			(hide yes)
 			(effects
@@ -8355,7 +8382,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351")
+		(lib_id "LED_KT-0603B:LED_KT-0603B")
 		(at 66.04 91.44 180)
 		(unit 1)
 		(body_style 1)
@@ -8376,7 +8403,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603B"
 			(at 53.086 99.314 0)
 			(hide yes)
 			(show_name no)
@@ -8388,7 +8415,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+		(property "Footprint" "LED_KT-0603B:LED_KT-0603B"
 			(at 66.04 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8410,7 +8437,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Blue LED 0603"
 			(at 66.04 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -8421,7 +8448,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 50.292 88.646 0)
 			(hide yes)
 			(show_name no)
@@ -8433,7 +8460,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 50.292 88.646 0)
 			(hide yes)
 			(show_name no)
@@ -8445,7 +8472,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 50.292 88.646 0)
 			(hide yes)
 			(show_name no)
@@ -8457,7 +8484,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603B"
 			(at 50.292 88.646 0)
 			(hide yes)
 			(show_name no)
@@ -8469,7 +8496,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 50.292 88.646 0)
 			(hide yes)
 			(show_name no)
@@ -8481,7 +8508,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 50.292 88.646 0)
 			(hide yes)
 			(show_name no)
@@ -8517,7 +8544,16 @@
 				(justify right bottom)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C2288"
+			(at 66.04 91.44 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603B"
 			(at 66.04 91.44 0)
 			(hide yes)
 			(effects
@@ -8654,7 +8690,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351")
+		(lib_id "LED_KT-0603B:LED_KT-0603B")
 		(at 66.04 73.66 180)
 		(unit 1)
 		(body_style 1)
@@ -8675,7 +8711,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Value" "LB Q99G.01-P1R1-35-1-5-R18"
+		(property "Value" "KT-0603B"
 			(at 53.086 81.534 0)
 			(hide yes)
 			(show_name no)
@@ -8687,7 +8723,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "Footprint" "LED_LBQ99G01P1R1351:LED_LBQ99G01P1R1351"
+		(property "Footprint" "LED_KT-0603B:LED_KT-0603B"
 			(at 66.04 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8709,7 +8745,7 @@
 				)
 			)
 		)
-		(property "Description" "LED Blue 2.85V 5mA USE THIS ONE"
+		(property "Description" "Blue LED 0603"
 			(at 66.04 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -8720,7 +8756,7 @@
 				)
 			)
 		)
-		(property "DATASHEET LINK" "https://look.ams-osram.com/m/5d39d28026a1abba/original/LB-Q99G-01.pdf"
+		(property "DATASHEET LINK" ""
 			(at 50.292 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -8732,7 +8768,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "HEIGHT" "0.75mm"
+		(property "HEIGHT" ""
 			(at 50.292 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -8744,7 +8780,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_NAME" "ams OSRAM"
+		(property "MANUFACTURER_NAME" ""
 			(at 50.292 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -8756,7 +8792,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MANUFACTURER_PART_NUMBER" "LB Q99G.01-P1R1-35-1"
+		(property "MANUFACTURER_PART_NUMBER" "KT-0603B"
 			(at 50.292 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -8768,7 +8804,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PART NUMBER" "720-LBQ99G01P1R135"
+		(property "MOUSER PART NUMBER" ""
 			(at 50.292 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -8780,7 +8816,7 @@
 				(justify right bottom)
 			)
 		)
-		(property "MOUSER PRICE/STOCK" "https://www.mouser.co.uk/ProductDetail/ams-OSRAM/LB-Q99G.01-P1R1-35-1?qs=IPgv5n7u5QZHWhEkNg3xgA%3D%3D"
+		(property "MOUSER PRICE/STOCK" ""
 			(at 50.292 70.866 0)
 			(hide yes)
 			(show_name no)
@@ -8816,7 +8852,16 @@
 				(justify right bottom)
 			)
 		)
-		(property "LCSC" "C37812485"
+		(property "LCSC" "C2288"
+			(at 66.04 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "KT-0603B"
 			(at 66.04 73.66 0)
 			(hide yes)
 			(effects
